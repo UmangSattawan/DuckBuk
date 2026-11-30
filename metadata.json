@@ -1,0 +1,6 @@
+{
+  "name": "DuckBuk",
+  "description": "Lightweight playful Discord-style voice room and screen share app built for Minecraft and mobile gamers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
